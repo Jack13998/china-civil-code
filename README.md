@@ -24,11 +24,11 @@
 
 ```bash
 # 通用 Agent
-git clone git@github.com:Jack13998/china-civil-code.git ~/.agents/skills/china-civil-code
+git clone https://github.com/Jack13998/china-civil-code.git ~/.agents/skills/china-civil-code
 # Claude Code
-git clone git@github.com:Jack13998/china-civil-code.git ~/.claude/skills/china-civil-code
+git clone https://github.com/Jack13998/china-civil-code.git ~/.claude/skills/china-civil-code
 # 项目内共享
-git clone git@github.com:Jack13998/china-civil-code.git .agents/skills/china-civil-code
+git clone https://github.com/Jack13998/china-civil-code.git .agents/skills/china-civil-code
 ```
 
 没有 skill 机制的模型，直接把 `SKILL.md` 连同 `chapters/`、`references/` 一起投喂进上下文即可。
